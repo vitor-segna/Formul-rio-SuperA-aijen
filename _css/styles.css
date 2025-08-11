@@ -1,0 +1,59 @@
+* {
+    background-color: rgba(88, 11, 161, 0.939);
+
+}
+
+body{
+    background-image: url("../_imagens/goku.png");
+    background-repeat: no-repeat;
+    background-position-x: right;
+    background-attachment: fixed;
+}
+
+h1 {
+    background-color: rgb(153, 43, 186);
+    text-align: center;
+    color: rgb(255, 187, 27);
+    border-style:dotted;
+    font-family: sans-serif;
+}
+
+input {
+    background-color: rgb(255, 255, 255);
+}
+
+fieldset {
+    color: white;
+    border: 4px solid yellow;
+
+}
+
+.name{
+    width: 1000px;
+    height: 20px;
+    border-radius: 4%;
+}
+.namm{
+    width: 500px;
+    height: 25px;
+   background-color: white;
+   color: gray;
+}
+.uni{
+    width: 450px;
+    height: 25px;
+    background-color: white;
+    color: gray;
+}
+.ob{
+    height: 150px;
+    width: 1160px;
+    background-color: white;
+}
+.tip{
+    height: 60px;
+    width: 150px;
+    background-color: rgb(153, 43, 186);
+    color: white;
+    border-radius: 10%;
+}
